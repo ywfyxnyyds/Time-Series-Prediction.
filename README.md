@@ -17,8 +17,8 @@
 
 | 数据文件 | 说明 |
 | --- | --- |
-| `Mumu.csv` | 数据中心节点资源利用率数据，含 CPU、内存及网络等指标 |
-| `Center.csv` | 数据中心相关备用数据，当前 Notebook 未直接读取 |
+| `Mumu.csv` | 数据中心节点资源利用率数据 |
+| `Center.csv` | 数据中心相关备用数据 |
 | `IBM Stock Data.csv` | IBM 股票历史数据 |
 | `LM169.csv` | 交通流量及速度数据 |
 | `Beijing.csv` | 北京气象时序数据 |
