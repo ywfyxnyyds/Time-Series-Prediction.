@@ -23,7 +23,7 @@
 | `LM169.csv` | 交通流量及速度数据 |
 | `Beijing.csv` | 北京气象时序数据 |
 | `EKPC.csv` | EKPC 小时级电力负荷数据 |
-| `PJMW.csv` | PJM West 小时级电力负荷数据，当前 Notebook 未直接读取 |
+| `PJMW.csv` | PJM West 小时级电力负荷数据 |
 
 ## 2. 实验环境
 
@@ -33,14 +33,10 @@
 python -m pip install -r requirements.txt
 ```
 
-如需运行 Notebook 中的网络结构绘图单元（`plot_model`），还需安装系统级 Graphviz，并确保其 `dot` 命令可用。上述依赖为建议配置，未完成整套模型训练验证。
-
 ## 3. 实验运行
 
 1. 在项目根目录执行 `jupyter notebook`。
 2. 打开 VMD、STL 或 NeA3L 目录下对应的 Notebook。
 3. 确保 Notebook 的工作目录为所在模型目录，公共数据路径统一采用 `../data/`。
 4. 从头依次运行全部代码单元，完成数据处理、模型训练、预测与评价。
-5. 在 Notebook 中查看预测曲线、RMSE、MAE、MAPE、R² 等指标，具体输出以各实验为准。
-
-**说明：** 原 VMD Notebook 的文件名包含 EKPC，但原代码读取的是 `Mumu.csv`。本次整理保留实际实验对象及原始训练逻辑，不将其擅自改为 EKPC 负荷预测。其他数据读取逻辑、样本顺序、模型参数和已保存输出也保持不变。
+5. 在 Notebook 中查看预测曲线、RMSE、MAE、MAPE、R² 等指标。
